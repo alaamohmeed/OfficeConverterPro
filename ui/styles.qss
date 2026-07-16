@@ -1,0 +1,342 @@
+/* OfficeConverterPro - Modern Fluent Design Stylesheet */
+
+/* Main Window */
+QMainWindow {
+    background-color: {{BG_COLOR}};
+    color: {{TEXT_COLOR}};
+    font-family: "Segoe UI", "Inter", "Helvetica Neue", sans-serif;
+}
+
+/* Global Text Elements */
+QLabel {
+    color: {{TEXT_COLOR}};
+}
+
+/* Sidebar Container */
+#SidebarFrame {
+    background-color: {{SIDEBAR_BG}};
+    border-right: 1px solid {{BORDER_COLOR}};
+    min-width: 220px;
+    max-width: 220px;
+}
+
+/* Sidebar Logo & App Name */
+#SidebarLogoLabel {
+    padding: 20px 10px 10px 10px;
+}
+
+#SidebarTitleLabel {
+    color: {{TEXT_COLOR}};
+    font-size: 16px;
+    font-weight: bold;
+    padding-bottom: 20px;
+}
+
+/* Sidebar Navigation Buttons */
+QPushButton.SidebarBtn {
+    background-color: transparent;
+    color: {{TEXT_COLOR_SECONDARY}};
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    font-size: 13px;
+    text-align: left;
+    margin: 4px 10px;
+}
+
+QPushButton.SidebarBtn:hover {
+    background-color: {{HOVER_BG}};
+    color: {{TEXT_COLOR}};
+}
+
+QPushButton.SidebarBtn:checked {
+    background-color: {{ACCENT_COLOR}};
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Main Content Panel */
+#ContentFrame {
+    background-color: {{BG_COLOR}};
+    padding: 20px;
+}
+
+/* Modern Card Layouts */
+QFrame.CardFrame {
+    background-color: {{CARD_BG}};
+    border: 1px solid {{BORDER_COLOR}};
+    border-radius: 8px;
+    padding: 15px;
+}
+
+/* Header Text styling */
+QLabel.HeaderLabel {
+    color: {{TEXT_COLOR}};
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+QLabel.SubHeaderLabel {
+    color: {{TEXT_COLOR_SECONDARY}};
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+/* Drag & Drop Frame */
+#DragDropFrame {
+    background-color: {{DRAG_DROP_BG}};
+    border: 2px dashed {{DRAG_DROP_BORDER}};
+    border-radius: 8px;
+    min-height: 150px;
+}
+
+#DragDropFrame:hover {
+    background-color: {{DRAG_DROP_HOVER_BG}};
+    border-color: {{ACCENT_COLOR}};
+}
+
+#DragDropIcon {
+    font-size: 48px;
+    margin-bottom: 5px;
+    color: {{TEXT_COLOR}};
+}
+
+#DragDropText {
+    font-size: 14px;
+    font-weight: 500;
+    color: {{TEXT_COLOR}};
+}
+
+#DragDropSubtext {
+    font-size: 11px;
+    color: {{TEXT_COLOR_SECONDARY}};
+}
+
+/* Input Fields (Line Edit, Path inputs) */
+QLineEdit {
+    background-color: {{INPUT_BG}};
+    color: {{TEXT_COLOR}};
+    border: 1px solid {{BORDER_COLOR}};
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+QLineEdit:focus {
+    border: 2px solid {{ACCENT_COLOR}};
+    background-color: {{CARD_BG}};
+}
+
+/* Dropdowns / ComboBoxes */
+QComboBox {
+    background-color: {{INPUT_BG}};
+    color: {{TEXT_COLOR}};
+    border: 1px solid {{BORDER_COLOR}};
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 13px;
+    min-width: 120px;
+}
+
+QComboBox:hover {
+    background-color: {{HOVER_BG}};
+}
+
+QComboBox:on {
+    border-color: {{ACCENT_COLOR}};
+}
+
+QComboBox QAbstractItemView {
+    background-color: {{CARD_BG}};
+    color: {{TEXT_COLOR}};
+    border: 1px solid {{BORDER_COLOR}};
+    selection-background-color: {{ACCENT_COLOR}};
+    selection-color: #ffffff;
+    outline: 0px;
+}
+
+/* Push Buttons (Standard and Accent) */
+QPushButton.PrimaryBtn {
+    background-color: {{ACCENT_COLOR}};
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+QPushButton.PrimaryBtn:hover {
+    background-color: {{ACCENT_HOVER}};
+}
+
+QPushButton.PrimaryBtn:pressed {
+    background-color: {{ACCENT_PRESSED}};
+}
+
+QPushButton.PrimaryBtn:disabled {
+    background-color: {{BORDER_COLOR}};
+    color: {{TEXT_COLOR_SECONDARY}};
+}
+
+QPushButton.SecondaryBtn {
+    background-color: {{INPUT_BG}};
+    color: {{TEXT_COLOR}};
+    border: 1px solid {{BORDER_COLOR}};
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 13px;
+}
+
+QPushButton.SecondaryBtn:hover {
+    background-color: {{HOVER_BG}};
+}
+
+QPushButton.SecondaryBtn:pressed {
+    background-color: {{BORDER_COLOR}};
+}
+
+QPushButton.DangerBtn {
+    background-color: {{DANGER_COLOR}};
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 13px;
+}
+
+QPushButton.DangerBtn:hover {
+    background-color: {{DANGER_HOVER}};
+}
+
+/* Table Widget (Queue List, Logs History) */
+QTableWidget {
+    background-color: {{CARD_BG}};
+    color: {{TEXT_COLOR}};
+    border: 1px solid {{BORDER_COLOR}};
+    border-radius: 6px;
+    gridline-color: {{BORDER_COLOR}};
+    font-size: 13px;
+}
+
+QTableWidget::item {
+    padding: 8px;
+    border-bottom: 1px solid {{BORDER_COLOR}};
+}
+
+QTableWidget::item:selected {
+    background-color: {{HOVER_BG}};
+    color: {{ACCENT_COLOR}};
+}
+
+QHeaderView::section {
+    background-color: {{SIDEBAR_BG}};
+    color: {{TEXT_COLOR}};
+    padding: 8px;
+    border: none;
+    border-bottom: 2px solid {{BORDER_COLOR}};
+    font-weight: bold;
+    font-size: 12px;
+}
+
+/* Progress Bar */
+QProgressBar {
+    background-color: {{INPUT_BG}};
+    border: 1px solid {{BORDER_COLOR}};
+    border-radius: 10px;
+    text-align: center;
+    color: {{TEXT_COLOR}};
+    font-weight: bold;
+    height: 20px;
+}
+
+QProgressBar::chunk {
+    background-color: {{ACCENT_COLOR}};
+    border-radius: 9px;
+}
+
+/* Scroll Bars (Modern Windows 11 style) */
+QScrollBar:vertical {
+    border: none;
+    background-color: transparent;
+    width: 8px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: {{BORDER_COLOR}};
+    min-height: 20px;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: {{TEXT_COLOR_SECONDARY}};
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    border: none;
+    background-color: transparent;
+    height: 8px;
+    margin: 0px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: {{BORDER_COLOR}};
+    min-width: 20px;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: {{TEXT_COLOR_SECONDARY}};
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    width: 0px;
+}
+
+/* Checkboxes */
+QCheckBox {
+    color: {{TEXT_COLOR}};
+    font-size: 13px;
+    spacing: 8px;
+}
+
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid {{BORDER_COLOR}};
+    border-radius: 3px;
+    background-color: {{INPUT_BG}};
+}
+
+QCheckBox::indicator:hover {
+    border-color: {{ACCENT_COLOR}};
+}
+
+QCheckBox::indicator:checked {
+    background-color: {{ACCENT_COLOR}};
+    border-color: {{ACCENT_COLOR}};
+    image: url(assets/check.png); /* Fallback to unicode indicator or custom render if needed */
+}
+
+/* Group Boxes */
+QGroupBox {
+    border: 1px solid {{BORDER_COLOR}};
+    border-radius: 8px;
+    margin-top: 15px;
+    padding-top: 15px;
+    font-weight: bold;
+    color: {{TEXT_COLOR}};
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 10px;
+    left: 10px;
+}
