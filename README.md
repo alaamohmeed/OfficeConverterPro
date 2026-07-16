@@ -2,6 +2,8 @@
 
 A Windows desktop app for converting Word, Excel, and PowerPoint files to PDF, and merging PDFs together — built with PySide6 and Microsoft Office COM automation.
 
+## ScreenShot
+
 <img width="1919" height="1079" alt="Screenshot 2026-07-16 230009" src="https://github.com/user-attachments/assets/b3bf6c5e-eddc-45c2-9930-382cdde40593" />
 <img width="1919" height="1079" alt="Screenshot 2026-07-16 230022" src="https://github.com/user-attachments/assets/6d763612-0c2f-4d7a-80f2-feac62727791" />
 <img width="1919" height="1079" alt="Screenshot 2026-07-16 230035" src="https://github.com/user-attachments/assets/5dd4a234-18e6-499e-ba4c-5c8a4a06291d" />
@@ -110,4 +112,4 @@ On first run, the app creates `~/.office_converter_pro/` containing:
 
 ## License
 
-This project For Imporve my skills.
+This project is part of my learning journey to enhance my programming skills and apply new concepts through practical development.
